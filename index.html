@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indi Bowl — Balanced Nutrition & Soulful Taste | Amsterdam</title>
+<meta name="description" content="Vegan & vegetarian ready-to-eat Indian bowls delivered fresh to your doorstep in Amsterdam. Every bowl = main dish + rice + salad. Order now for Tuesday & Thursday delivery.">
+<meta name="keywords" content="Indi Bowl, vegan bowls Amsterdam, vegetarian delivery Amsterdam, Indian food delivery, healthy meal delivery Netherlands">
+<meta name="author" content="Indi Bowl">
+<meta name="theme-color" content="#e33746">
+<!-- Open Graph -->
+<meta property="og:title" content="Indi Bowl — Fresh Indian Bowls Delivered in Amsterdam">
+<meta property="og:description" content="Vegan & vegetarian bowls, cooked fresh every morning. Main dish + rice + salad. Delivered Tue & Thu.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://indibowl.nl">
+<meta property="og:image" content="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1200&h=630&fit=crop">
+<meta property="og:locale" content="en_NL">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Indi Bowl — Fresh Indian Bowls Delivered in Amsterdam">
+<meta name="twitter:description" content="Balanced nutrition & soulful taste. Vegan & vegetarian bowls delivered fresh.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1200&h=630&fit=crop">
+<link rel="canonical" href="https://indibowl.nl">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪷</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════
+   INDI BOWL v3 — Premium Build with Full Animations
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Theme Variables ── */
+:root, [data-theme="light"] {
+  --red: #e33746;
+  --red-deep: #c1121f;
+  --red-glow: rgba(227,55,70,0.12);
+  --yellow: #f3bb05;
+  --yellow-light: #fef9e7;
+  --yellow-glow: rgba(243,187,5,0.15);
+  --green: #057c5a;
+  --green-deep: #045e44;
+  --green-glow: rgba(5,124,90,0.12);
+  --maroon: #71160c;
+  --maroon-light: rgba(113,22,12,0.06);
+  --beige: #f1e0c2;
+  --cream: #FFF9F0;
+  --dark: #211114;
+  --dark-soft: #3a3a3a;
+  --gray: #6b7280;
+  --gray-light: #f4f4f5;
+  --white: #ffffff;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555555;
+  --border: rgba(0,0,0,0.06);
+  --nav-bg: var(--red);
+  --font-h: 'Baloo 2', cursive;
+  --font-b: 'Nunito', sans-serif;
+  --r: 1rem;
+  --rl: 1.5rem;
+  --rxl: 2rem;
+  --rf: 9999px;
+  --s-sm: 0 1px 4px rgba(0,0,0,0.05);
+  --s-md: 0 4px 24px rgba(0,0,0,0.07);
+  --s-lg: 0 16px 48px rgba(0,0,0,0.10);
+  --s-xl: 0 24px 64px rgba(0,0,0,0.14);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+[data-theme="dark"] {
+  --bg-primary: #0f0f0f;
+  --bg-secondary: #1a1a1a;
+  --text-primary: #f0f0f0;
+  --text-secondary: #a0a0a0;
+  --border: rgba(255,255,255,0.08);
+  --white: #0f0f0f;
+  --dark: #f0f0f0;
+  --dark-soft: #e0e0e0;
+  --gray: #9ca3af;
+  --gray-light: #1f1f1f;
+  --cream: #1a1510;
+  --beige: #1e1610;
+  --maroon-light: rgba(227,55,70,0.1);
+  --nav-bg: #1a0a0c;
+}
+
+/* ── Reset & Base ── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 120px; }
+body {
+  font-family: var(--font-b);
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color .4s ease, color .4s ease;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+button { font-family: var(--font-b); cursor: pointer; border: none; }
+input, select, textarea { font-family: var(--font-b); }
+
+/* ── Loading Screen ── */
+.loader {
+  position: fixed; inset: 0; z-index: 9999;
+  background: var(--red);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  transition: opacity .6s ease, visibility .6s ease;
+}
+.loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader-bowl {
+  font-size: 64px; animation: loaderBounce 1s var(--ease-bounce) infinite;
+}
+.loader-text {
+  font-family: var(--font-h); font-size: 28px;
+  font-weight: 700; color: white; margin-top: 16px;
+  opacity: 0; animation: fadeIn .5s ease .3s forwards;
+}
+.loader-bar {
+  width: 120px; height: 3px; background: rgba(255,255,255,0.2);
+  border-radius: 3px; margin-top: 24px; overflow: hidden;
+}
+.loader-bar-fill {
+  width: 0; height: 100%; background: white; border-radius: 3px;
+  animation: loaderFill 1.5s var(--ease) forwards;
+}
+@keyframes loaderBounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-20px) scale(1.1); }
+}
+@keyframes loaderFill { to { width: 100%; } }
+
+/* ── Animations ── */
+@keyframes fadeUp { from { opacity:0; transform:translateY(40px) } to { opacity:1; transform:translateY(0) } }
+@keyframes fadeIn { from { opacity:0 } to { opacity:1 } }
+@keyframes scaleIn { from { opacity:0; transform:scale(0.88) } to { opacity:1; transform:scale(1) } }
+@keyframes slideInLeft { from { opacity:0; transform:translateX(-40px) } to { opacity:1; transform:translateX(0) } }
+@keyframes slideInRight { from { opacity:0; transform:translateX(40px) } to { opacity:1; transform:translateX(0) } }
+@keyframes float { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-14px) } }
+@keyframes pulse { 0%,100% { transform:scale(1); opacity:1 } 50% { transform:scale(1.25); opacity:.5 } }
+@keyframes marquee { from { transform:translateX(0) } to { transform:translateX(-50%) } }
+@keyframes bounceIn { 0% { transform:scale(0) } 60% { transform:scale(1.15) } 100% { transform:scale(1) } }
+@keyframes countUp { from { opacity:0; transform:translateY(20px) } to { opacity:1; transform:translateY(0) } }
+@keyframes glow { 0%,100% { box-shadow: 0 0 20px rgba(243,187,5,0.2) } 50% { box-shadow: 0 0 40px rgba(243,187,5,0.4) } }
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0; transform: translateY(36px);
+  transition: opacity 1s var(--ease), transform 1s var(--ease);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-left { opacity:0; transform:translateX(-36px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+.reveal-left.visible { opacity:1; transform:translateX(0); }
+.reveal-right { opacity:0; transform:translateX(36px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+.reveal-right.visible { opacity:1; transform:translateX(0); }
+.reveal-scale { opacity:0; transform:scale(0.9); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+.reveal-scale.visible { opacity:1; transform:scale(1); }
+
+/* Stagger delays */
+.stagger-1 { transition-delay: .05s !important; }
+.stagger-2 { transition-delay: .12s !important; }
+.stagger-3 { transition-delay: .2s !important; }
+.stagger-4 { transition-delay: .28s !important; }
+.stagger-5 { transition-delay: .36s !important; }
+.stagger-6 { transition-delay: .44s !important; }
+
+/* Tilt hover effect */
+.tilt-card {
+  transition: transform .5s var(--ease), box-shadow .5s var(--ease);
+  transform-style: preserve-3d;
+}
+.tilt-card:hover {
+  transform: perspective(800px) rotateX(2deg) rotateY(-2deg) translateY(-8px);
+  box-shadow: var(--s-lg), 0 0 0 1px var(--border);
+}
+
+/* ── Navigation ── */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  height: 68px; display: flex; align-items: center;
+  justify-content: space-between; padding: 0 40px;
+  background: var(--nav-bg);
+  box-shadow: 0 2px 16px rgba(0,0,0,0.15);
+  transition: all .4s ease;
+}
+.nav.scrolled { height: 60px; box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+.nav-logo {
+  font-family: var(--font-h); font-size: 24px; font-weight: 700;
+  color: white; display: flex; align-items: center; gap: 8px; cursor: pointer;
+}
+.nav-logo .material-symbols-outlined { font-size: 28px; }
+.nav-center { display: flex; gap: 28px; align-items: center; }
+.nav-link {
+  font-size: 14px; font-weight: 600; color: rgba(255,255,255,.85);
+  transition: color .2s; position: relative; padding: 4px 0;
+}
+.nav-link::after {
+  content: ''; position: absolute; bottom: -2px; left: 0; right: 0;
+  height: 2px; background: var(--yellow); border-radius: 2px;
+  transform: scaleX(0); transition: transform .3s var(--ease);
+  transform-origin: center;
+}
+.nav-link:hover { color: white; }
+.nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+.nav-link.active { color: white; }
+.nav-right { display: flex; align-items: center; gap: 10px; }
+.nav-cta {
+  background: var(--yellow); color: var(--maroon);
+  padding: 10px 24px; border-radius: var(--r);
+  font-size: 13px; font-weight: 700;
+  transition: all .3s var(--ease);
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.nav-cta:hover { transform: scale(1.04); box-shadow: 0 4px 16px var(--yellow-glow); }
+.nav-admin {
+  background: rgba(255,255,255,.12); color: white;
+  font-size: 13px; font-weight: 600; padding: 10px 16px;
+  border-radius: var(--r); transition: all .2s;
+}
+.nav-admin:hover { background: rgba(255,255,255,.22); }
+.nav-theme {
+  background: rgba(255,255,255,.12); color: white;
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  transition: all .3s; font-size: 18px;
+}
+.nav-theme:hover { background: rgba(255,255,255,.22); transform: rotate(30deg); }
+.nav-theme .material-symbols-outlined { font-size: 20px; }
+
+/* Hamburger */
+.hamburger {
+  display: none; background: none; width: 36px; height: 36px;
+  flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+}
+.hamburger span { width: 22px; height: 2px; background: white; border-radius: 2px; transition: all .3s; }
+.mobile-menu {
+  display: none; position: fixed; top: 68px; left: 0; right: 0;
+  background: var(--bg-primary); padding: 20px 32px 28px;
+  flex-direction: column; gap: 4px;
+  border-bottom: 1px solid var(--border);
+  z-index: 99; animation: fadeIn .3s ease;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-size: 16px; font-weight: 600; padding: 14px 0;
+  border-bottom: 1px solid var(--border); color: var(--text-primary);
+}
+
+/* ── Delivery Status Bar ── */
+.delivery-bar {
+  position: fixed; top: 68px; left: 0; right: 0; z-index: 90;
+  background: var(--green); color: white; text-align: center;
+  padding: 10px 20px; font-size: 13px; font-weight: 600;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  transition: all .3s ease;
+}
+.delivery-bar .material-symbols-outlined { font-size: 18px; animation: pulse 2s infinite; }
+.delivery-bar-close {
+  position: absolute; right: 16px; background: none; color: white;
+  font-size: 18px; opacity: .7; transition: opacity .2s;
+}
+.delivery-bar-close:hover { opacity: 1; }
+.delivery-bar.hidden { transform: translateY(-100%); opacity: 0; pointer-events: none; }
+
+/* ── Hero ── */
+.hero {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+  background-image: linear-gradient(rgba(0,0,0,.1) 0%, rgba(0,0,0,.55) 100%),
+    url('https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1600&h=900&fit=crop');
+  background-size: cover; background-position: center;
+  background-attachment: fixed;
+  padding: 140px 40px 80px;
+}
+.hero-inner { max-width: 800px; text-align: center; position: relative; z-index: 1; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,.12); backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,.18);
+  padding: 8px 24px; border-radius: var(--rf);
+  font-size: 13px; font-weight: 600; color: white;
+  margin-bottom: 28px;
+  opacity: 0; animation: fadeUp .8s var(--ease) .4s forwards;
+}
+.hero-badge-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--yellow); animation: pulse 2.5s ease infinite;
+}
+.hero h1 {
+  font-family: var(--font-h); font-size: clamp(44px, 6.5vw, 84px);
+  font-weight: 800; line-height: 1.02; color: white;
+  margin-bottom: 16px; letter-spacing: -0.025em;
+  opacity: 0; animation: fadeUp .9s var(--ease) .6s forwards;
+}
+.hero-sub {
+  font-size: 20px; line-height: 1.7; color: rgba(255,255,255,.82);
+  max-width: 520px; margin: 0 auto 44px;
+  opacity: 0; animation: fadeUp .9s var(--ease) .8s forwards;
+}
+.hero-actions {
+  display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;
+  opacity: 0; animation: fadeUp .9s var(--ease) 1s forwards;
+}
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--yellow); color: var(--maroon); border: none;
+  padding: 16px 36px; border-radius: var(--r);
+  font-size: 16px; font-weight: 700;
+  transition: all .4s var(--ease);
+  position: relative; overflow: hidden;
+}
+.btn-primary::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.2), transparent);
+  transform: translateX(-100%); transition: transform .6s;
+}
+.btn-primary:hover::after { transform: translateX(100%); }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 36px var(--yellow-glow); }
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,.12); color: white;
+  border: 1.5px solid rgba(255,255,255,.35);
+  padding: 16px 36px; border-radius: var(--r);
+  font-size: 16px; font-weight: 700;
+  backdrop-filter: blur(8px);
+  transition: all .3s ease;
+}
+.btn-secondary:hover { background: rgba(255,255,255,.22); transform: translateY(-2px); }
+.hero-dots {
+  position: absolute; bottom: 36px; left: 50%;
+  transform: translateX(-50%); display: flex; gap: 10px; z-index: 5;
+}
+.hero-dots span {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: rgba(255,255,255,.3); transition: all .4s var(--ease);
+  cursor: pointer;
+}
+.hero-dots span:hover { background: rgba(255,255,255,.6); }
+.hero-dots span.active { background: white; width: 28px; border-radius: 5px; }
+
+/* Hero Slider */
+.hero-slides { position: relative; width: 100%; }
+.hero-slide {
+  position: absolute; inset: 0;
+  opacity: 0; transition: opacity .8s ease;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  pointer-events: none;
+}
+.hero-slide.active { opacity: 1; pointer-events: auto; position: relative; }
+.hero-slide h1 {
+  font-family: var(--font-h); font-size: clamp(44px, 6.5vw, 84px);
+  font-weight: 800; line-height: 1.02; color: white;
+  margin-bottom: 16px; letter-spacing: -0.025em;
+}
+.hero-slide .hero-sub {
+  font-size: 20px; line-height: 1.7; color: rgba(255,255,255,.82);
+  max-width: 520px; margin: 0 auto 44px;
+}
+.hero-bg {
+  position: absolute; inset: 0; background-size: cover;
+  background-position: center; transition: opacity 1s ease;
+  opacity: 0; z-index: 0;
+}
+.hero-bg.active { opacity: 1; }
+.hero-bg::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(rgba(0,0,0,.1) 0%, rgba(0,0,0,.55) 100%);
+}
+.hero-nav-arrow {
+  position: absolute; top: 50%; z-index: 5;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(255,255,255,.12); backdrop-filter: blur(8px);
+  color: white; display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: all .3s var(--ease); border: 1px solid rgba(255,255,255,.15);
+}
+.hero-nav-arrow:hover { background: rgba(255,255,255,.25); transform: translateY(-50%) scale(1.08); }
+.hero-nav-arrow.prev { left: 24px; transform: translateY(-50%); }
+.hero-nav-arrow.next { right: 24px; transform: translateY(-50%); }
+.hero-nav-arrow .material-symbols-outlined { font-size: 22px; }
+.hero-scroll-hint {
+  position: absolute; bottom: 80px; left: 50%;
+  transform: translateX(-50%);
+  opacity: 0; animation: fadeIn 1s ease 2s forwards;
+}
+.hero-scroll-hint .material-symbols-outlined {
+  color: rgba(255,255,255,.5); font-size: 28px;
+  animation: float 2s ease infinite;
+}
+
+/* ── Marquee ── */
+.marquee-strip {
+  background: var(--dark); color: white;
+  padding: 14px 0; overflow: hidden; white-space: nowrap;
+}
+[data-theme="dark"] .marquee-strip { background: #1a1a1a; }
+.marquee-track {
+  display: inline-flex; animation: marquee 30s linear infinite;
+}
+.marquee-track span {
+  font-size: 13px; font-weight: 600;
+  letter-spacing: .08em; text-transform: uppercase;
+  padding: 0 28px; opacity: .6;
+}
+.marquee-dot {
+  width: 5px; height: 5px; background: var(--red);
+  border-radius: 50%; display: inline-block;
+  vertical-align: middle; margin: 0 20px;
+}
+
+/* ── Section Base ── */
+.section {
+  padding: 120px 48px;
+  max-width: 1240px; margin: 0 auto;
+}
+.section-label {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .15em; color: var(--red); margin-bottom: 14px;
+}
+.section-label::before {
+  content: ''; width: 28px; height: 3px;
+  background: var(--red); border-radius: 2px;
+}
+.section-title {
+  font-family: var(--font-h);
+  font-size: clamp(34px, 4.5vw, 56px);
+  font-weight: 700; line-height: 1.1;
+  color: var(--maroon); margin-bottom: 16px;
+}
+[data-theme="dark"] .section-title { color: var(--text-primary); }
+.section-desc {
+  font-size: 16px; line-height: 1.85;
+  color: var(--text-secondary);
+  max-width: 540px; margin-bottom: 56px;
+}
+.section-center { text-align: center; }
+.section-center .section-label { justify-content: center; }
+.section-center .section-desc { margin-left: auto; margin-right: auto; }
+
+/* ── Stats Counter ── */
+.stats-strip {
+  display: flex; justify-content: center; gap: 64px;
+  padding: 72px 40px;
+  background: var(--cream);
+  position: relative; overflow: hidden;
+}
+[data-theme="dark"] .stats-strip { background: var(--bg-secondary); }
+.stats-strip::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, var(--yellow-glow), transparent 70%);
+  opacity: .5;
+}
+.stat-item {
+  text-align: center; position: relative; z-index: 1;
+}
+.stat-num {
+  font-family: var(--font-h); font-size: 52px; font-weight: 800;
+  color: var(--red); line-height: 1; margin-bottom: 6px;
+}
+.stat-label {
+  font-size: 14px; font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* ── Logos Strip ── */
+.logos-strip {
+  padding: 48px 40px; text-align: center;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.logos-title {
+  font-size: 12px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .15em; color: var(--gray); margin-bottom: 28px;
+}
+.logos-row {
+  display: flex; align-items: center; justify-content: center;
+  gap: 48px; flex-wrap: wrap; opacity: .45;
+}
+.logos-row span {
+  font-family: var(--font-h); font-size: 20px; font-weight: 700;
+  color: var(--text-primary); white-space: nowrap;
+}
+
+/* ── About ── */
+.about-section { background: var(--beige); position: relative; }
+[data-theme="dark"] .about-section { background: var(--bg-secondary); }
+.about-inner { max-width: 1240px; margin: 0 auto; padding: 120px 48px; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.about-img-wrap {
+  position: relative; border-radius: var(--rxl); overflow: hidden;
+  aspect-ratio: 4/5; box-shadow: var(--s-lg);
+}
+.about-img { width: 100%; height: 100%; object-fit: cover; transition: transform 8s ease; }
+.about-img-wrap:hover .about-img { transform: scale(1.05); }
+.about-img-overlay {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 32px; background: linear-gradient(transparent, rgba(0,0,0,.55));
+  color: white; font-style: italic; font-size: 16px;
+}
+.about-text { font-size: 16px; line-height: 1.9; color: var(--text-secondary); margin-bottom: 20px; }
+.about-values { display: flex; gap: 20px; margin-top: 36px; flex-wrap: wrap; }
+.about-value {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 14px; font-weight: 700; color: var(--maroon);
+}
+[data-theme="dark"] .about-value { color: var(--text-primary); }
+.about-value-icon {
+  width: 48px; height: 48px; border-radius: 50%;
+  background: var(--maroon-light);
+  display: flex; align-items: center; justify-content: center;
+  transition: all .3s var(--ease);
+}
+.about-value:hover .about-value-icon {
+  background: var(--red); transform: scale(1.1);
+}
+.about-value:hover .about-value-icon .material-symbols-outlined { color: white; }
+.about-value-icon .material-symbols-outlined { font-size: 22px; color: var(--maroon); transition: color .3s; }
+
+/* ── How It Works ── */
+.how-section { background: var(--yellow); position: relative; overflow: hidden; }
+.how-section::before {
+  content: ''; position: absolute; top: -100px; right: -100px;
+  width: 300px; height: 300px; border-radius: 50%;
+  background: rgba(255,255,255,.1);
+}
+.how-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.how-card {
+  background: rgba(255,255,255,.3); padding: 36px 24px;
+  border-radius: var(--r); text-align: center;
+  transition: all .5s var(--ease); backdrop-filter: blur(4px);
+}
+.how-card:hover { transform: translateY(-10px); background: rgba(255,255,255,.55); box-shadow: var(--s-md); }
+.how-card-icon {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: rgba(255,255,255,.55); display: flex;
+  align-items: center; justify-content: center;
+  margin: 0 auto 16px; transition: all .4s var(--ease);
+}
+.how-card:hover .how-card-icon { background: var(--green); transform: scale(1.1); }
+.how-card:hover .how-card-icon .material-symbols-outlined { color: white; }
+.how-card-icon .material-symbols-outlined { font-size: 34px; color: #1b0e0e; transition: color .3s; }
+.how-num {
+  font-family: var(--font-h); font-size: 48px; font-weight: 800;
+  color: rgba(27,14,14,.08); line-height: 1; margin-bottom: 8px;
+}
+.how-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; color: #1b0e0e; }
+.how-card p { font-size: 14px; line-height: 1.7; color: rgba(0,0,0,.55); }
+.how-section .section-title { color: #1b0e0e; }
+.how-section .section-label { color: rgba(27,14,14,.45); }
+.how-section .section-label::before { background: rgba(27,14,14,.25); }
+.how-section .section-desc { color: rgba(0,0,0,.5); }
+
+/* ── Menu ── */
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
+.menu-card {
+  background: var(--bg-primary); border-radius: var(--rl); overflow: hidden;
+  box-shadow: var(--s-sm); border: 1px solid var(--border);
+  transition: all .5s var(--ease); position: relative;
+}
+.menu-card:hover { box-shadow: var(--s-lg); border-color: transparent; }
+.menu-card-img { height: 200px; overflow: hidden; position: relative; }
+.menu-card-img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .7s var(--ease);
+}
+.menu-card:hover .menu-card-img img { transform: scale(1.08); }
+.menu-card-img .emoji-fallback {
+  width: 100%; height: 100%; display: flex;
+  align-items: center; justify-content: center;
+  background: linear-gradient(135deg, var(--beige), var(--cream));
+  font-size: 72px;
+}
+.menu-tag {
+  position: absolute; top: 14px; right: 14px;
+  color: white; padding: 5px 14px; border-radius: var(--rf);
+  font-size: 11px; font-weight: 700; letter-spacing: .05em;
+  text-transform: uppercase; backdrop-filter: blur(4px);
+}
+.menu-tag.bestseller { background: var(--red); }
+.menu-tag.vegan { background: var(--green); }
+.menu-tag.new { background: var(--yellow); color: var(--maroon); }
+.menu-tag.spicy { background: #DC2626; }
+.menu-nutrition {
+  display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap;
+}
+.menu-nutrition-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 11px; font-weight: 600; color: var(--gray);
+  background: var(--gray-light); padding: 4px 10px;
+  border-radius: var(--rf);
+}
+.menu-nutrition-badge .material-symbols-outlined { font-size: 14px; }
+.menu-card-body { padding: 22px 24px 26px; }
+.menu-card-body h3 {
+  font-family: var(--font-h); font-size: 20px; font-weight: 700;
+  margin-bottom: 6px; color: var(--maroon);
+}
+[data-theme="dark"] .menu-card-body h3 { color: var(--text-primary); }
+.menu-card-body p { font-size: 14px; line-height: 1.65; color: var(--text-secondary); }
+.menu-empty { text-align: center; padding: 80px 40px; background: var(--cream); border-radius: var(--rl); }
+
+/* ── Gallery ── */
+.gallery-section { background: var(--cream); }
+[data-theme="dark"] .gallery-section { background: var(--bg-secondary); }
+.gallery-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto; gap: 14px;
+}
+.gallery-item {
+  border-radius: var(--r); overflow: hidden;
+  position: relative; cursor: pointer;
+}
+.gallery-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .7s var(--ease);
+}
+.gallery-item:hover img { transform: scale(1.1); }
+.gallery-item.tall { grid-row: span 2; }
+.gallery-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(transparent 50%, rgba(0,0,0,.5));
+  opacity: 0; transition: opacity .4s;
+  display: flex; align-items: flex-end;
+  padding: 18px; color: white; font-size: 14px; font-weight: 700;
+}
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+
+/* ── Bowl of the Day ── */
+.botd-section { background: var(--green); color: white; position: relative; overflow: hidden; }
+.botd-section::before {
+  content: ''; position: absolute; bottom: -150px; left: -150px;
+  width: 400px; height: 400px; border-radius: 50%;
+  background: rgba(255,255,255,.04);
+}
+.botd-header { padding: 60px 48px 0; max-width: 1240px; margin: 0 auto; }
+.botd-content { max-width: 1240px; margin: 0 auto; padding: 28px 48px 80px; }
+.botd-scroll {
+  display: flex; gap: 24px; overflow-x: auto; padding-bottom: 8px;
+  scrollbar-width: none; -ms-overflow-style: none;
+}
+.botd-scroll::-webkit-scrollbar { display: none; }
+.botd-card {
+  min-width: 320px; background: var(--bg-primary);
+  border-radius: var(--rl); overflow: hidden;
+  box-shadow: var(--s-lg); flex-shrink: 0;
+}
+.botd-card-img { height: 200px; overflow: hidden; }
+.botd-card-img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .6s var(--ease);
+}
+.botd-card:hover .botd-card-img img { transform: scale(1.06); }
+.botd-card-body { padding: 22px 24px 26px; }
+.botd-card-body h3 {
+  font-family: var(--font-h); font-size: 19px; font-weight: 700;
+  color: var(--dark-soft); margin-bottom: 6px;
+}
+[data-theme="dark"] .botd-card-body h3 { color: var(--text-primary); }
+.botd-card-body p { font-size: 13px; color: var(--gray); line-height: 1.6; margin-bottom: 16px; }
+.botd-add-btn {
+  background: var(--green); color: white;
+  padding: 12px 24px; border-radius: var(--rf);
+  font-size: 14px; font-weight: 700; width: 100%;
+  transition: all .3s var(--ease);
+}
+.botd-add-btn:hover { background: var(--green-deep); transform: translateY(-2px); }
+.botd-extras-title {
+  font-family: var(--font-h); font-size: 22px; font-weight: 700;
+  margin: 36px 0 18px;
+}
+.botd-extra {
+  display: flex; align-items: center;
+  background: var(--bg-primary); border-radius: var(--rl);
+  overflow: hidden; box-shadow: var(--s-md); margin-bottom: 14px;
+  transition: all .4s var(--ease);
+}
+.botd-extra:hover { transform: translateY(-4px); box-shadow: var(--s-lg); }
+.botd-extra-img { width: 96px; height: 96px; object-fit: cover; flex-shrink: 0; }
+.botd-extra-info { flex: 1; padding: 16px; }
+.botd-extra-info h4 { font-size: 15px; font-weight: 700; color: var(--dark-soft); }
+[data-theme="dark"] .botd-extra-info h4 { color: var(--text-primary); }
+.botd-extra-info span { font-size: 13px; color: var(--gray); }
+.botd-extra-btn {
+  background: var(--maroon); color: white;
+  padding: 8px 20px; border-radius: var(--rf);
+  font-size: 12px; font-weight: 700; margin-right: 16px;
+  flex-shrink: 0; transition: all .3s;
+}
+.botd-extra-btn:hover { opacity: .85; transform: scale(1.05); }
+.botd-section .section-title { color: white; }
+.botd-section .section-label { color: rgba(255,255,255,.5); }
+.botd-section .section-label::before { background: rgba(255,255,255,.3); }
+
+/* ── Pricing ── */
+.pricing-section { background: var(--dark); color: white; position: relative; overflow: hidden; }
+[data-theme="dark"] .pricing-section { background: #0a0a0a; }
+.pricing-section::before {
+  content: ''; position: absolute; top: -200px; right: -200px;
+  width: 500px; height: 500px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(227,55,70,.12), transparent 70%);
+}
+.pricing-inner { max-width: 1240px; margin: 0 auto; padding: 120px 48px; }
+.pricing-section .section-label { color: rgba(255,255,255,.3); }
+.pricing-section .section-label::before { background: rgba(255,255,255,.15); }
+.pricing-section .section-title { color: white; }
+.pricing-section .section-desc { color: rgba(255,255,255,.38); }
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; position: relative; z-index: 1; }
+.price-card {
+  background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.07);
+  border-radius: var(--rl); padding: 44px 32px;
+  transition: all .5s var(--ease);
+}
+.price-card:hover { background: rgba(255,255,255,.06); transform: translateY(-8px); }
+.price-card.featured {
+  background: var(--red); border-color: transparent;
+  box-shadow: 0 24px 64px rgba(227,55,70,.3);
+  transform: scale(1.04);
+}
+.price-card.featured:hover { transform: scale(1.04) translateY(-8px); }
+.price-label {
+  font-size: 12px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .1em; opacity: .45; margin-bottom: 24px;
+}
+.price-card.featured .price-label { opacity: .85; }
+.price-amount {
+  font-family: var(--font-h); font-size: 52px;
+  font-weight: 700; margin-bottom: 8px; line-height: 1;
+}
+.price-amount span { font-size: 18px; font-weight: 400; opacity: .55; }
+.price-detail { font-size: 14px; opacity: .45; line-height: 1.6; margin-bottom: 28px; }
+.price-features { display: flex; flex-direction: column; gap: 14px; }
+.price-feature { display: flex; align-items: center; gap: 10px; font-size: 14px; opacity: .8; }
+
+/* ── Promo ── */
+.promo-section {
+  background: var(--red); padding: 100px 40px; text-align: center;
+  position: relative; overflow: hidden;
+}
+.promo-section::before {
+  content: ''; position: absolute; inset: 0; opacity: .1;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23fff' fill-opacity='.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.promo-inner { position: relative; z-index: 1; max-width: 460px; margin: 0 auto; }
+.promo-bowl {
+  width: 220px; height: 220px; border-radius: 50%;
+  margin: 0 auto 32px; overflow: hidden;
+  border: 6px solid rgba(255,255,255,.25);
+  background: white; box-shadow: 0 16px 48px rgba(0,0,0,.2);
+  animation: glow 3s ease infinite;
+}
+.promo-bowl img { width: 100%; height: 100%; object-fit: cover; }
+.promo-title {
+  font-family: var(--font-h);
+  font-size: clamp(38px, 5vw, 56px);
+  font-weight: 800; color: white; margin-bottom: 14px;
+}
+.promo-desc { font-size: 17px; color: rgba(255,255,255,.85); margin-bottom: 28px; line-height: 1.6; }
+.promo-code {
+  display: inline-block; border: 2px dashed rgba(255,255,255,.4);
+  padding: 14px 32px; border-radius: var(--r); margin-bottom: 36px;
+}
+.promo-code span {
+  font-size: 22px; font-weight: 700;
+  letter-spacing: .25em; color: white;
+}
+
+/* ── Deadlines ── */
+.deadlines-boxes { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
+.deadline-box {
+  background: var(--cream); padding: 40px 52px;
+  border-radius: var(--rl); text-align: center;
+  min-width: 250px; border: 1px solid var(--border);
+  transition: all .4s var(--ease);
+}
+[data-theme="dark"] .deadline-box { background: var(--bg-secondary); }
+.deadline-box:hover { transform: translateY(-6px); box-shadow: var(--s-md); }
+.deadline-label {
+  font-size: 12px; font-weight: 700; color: var(--red);
+  letter-spacing: .1em; text-transform: uppercase; margin-bottom: 14px;
+}
+.deadline-day { font-family: var(--font-h); font-size: 32px; font-weight: 700; color: var(--maroon); }
+[data-theme="dark"] .deadline-day { color: var(--text-primary); }
+.deadline-time { font-size: 14px; color: var(--text-secondary); margin-top: 6px; }
+
+/* ── Testimonials ── */
+.testimonials-section { background: var(--green); color: white; position: relative; overflow: hidden; }
+.testimonials-section::after {
+  content: ''; position: absolute; top: -100px; left: -100px;
+  width: 300px; height: 300px; border-radius: 50%;
+  background: rgba(255,255,255,.03);
+}
+.testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.testimonial-card {
+  padding: 40px 28px; border-radius: var(--rl); text-align: center;
+  transition: all .5s var(--ease); position: relative;
+}
+.testimonial-card:hover { background: rgba(255,255,255,.08); transform: translateY(-8px); }
+.testimonial-avatar {
+  width: 80px; height: 80px; border-radius: 50%;
+  margin: 0 auto 18px; overflow: hidden;
+  border: 3px solid rgba(255,255,255,.2);
+  transition: border-color .3s;
+}
+.testimonial-card:hover .testimonial-avatar { border-color: var(--yellow); }
+.testimonial-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.testimonial-stars {
+  color: var(--yellow); margin-bottom: 18px;
+  display: flex; justify-content: center; gap: 2px;
+}
+.testimonial-stars .material-symbols-outlined { font-size: 22px; }
+.testimonial-text { font-size: 15px; line-height: 1.85; font-style: italic; margin-bottom: 22px; opacity: .92; }
+.testimonial-name { font-size: 16px; font-weight: 700; }
+.testimonials-section .section-title { color: white; }
+.testimonials-section .section-label { color: rgba(255,255,255,.45); }
+.testimonials-section .section-label::before { background: rgba(255,255,255,.25); }
+.testimonials-section .section-desc { color: rgba(255,255,255,.55); }
+
+/* ── FAQ ── */
+.faq-section { background: var(--beige); }
+[data-theme="dark"] .faq-section { background: var(--bg-secondary); }
+.faq-list { max-width: 720px; margin: 0 auto; }
+.faq-item { border-top: 2px solid var(--yellow); overflow: hidden; }
+.faq-q {
+  width: 100%; background: none; text-align: left;
+  padding: 24px 0; font-size: 17px; font-weight: 700;
+  color: var(--text-primary); display: flex;
+  justify-content: space-between; align-items: center;
+  gap: 16px; cursor: pointer; transition: color .2s;
+}
+.faq-q:hover { color: var(--red); }
+.faq-q .material-symbols-outlined {
+  color: var(--red); transition: transform .35s var(--ease); flex-shrink: 0;
+}
+.faq-item.open .faq-q .material-symbols-outlined { transform: rotate(180deg); }
+.faq-a {
+  max-height: 0; overflow: hidden;
+  transition: max-height .5s var(--ease), padding .5s var(--ease);
+}
+.faq-item.open .faq-a { max-height: 300px; padding-bottom: 24px; }
+.faq-a p { font-size: 15px; line-height: 1.85; color: var(--text-secondary); }
+
+/* ── Newsletter ── */
+.newsletter-section {
+  background: var(--maroon); color: white; text-align: center;
+  padding: 100px 48px; position: relative; overflow: hidden;
+}
+.newsletter-inner { position: relative; z-index: 1; max-width: 560px; margin: 0 auto; }
+.newsletter-title {
+  font-family: var(--font-h);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 700; margin-bottom: 14px;
+}
+.newsletter-desc { font-size: 16px; opacity: .78; margin-bottom: 36px; line-height: 1.7; }
+.newsletter-form { display: flex; gap: 10px; max-width: 440px; margin: 0 auto; }
+.newsletter-input {
+  flex: 1; padding: 16px 22px;
+  border: 2px solid rgba(255,255,255,.2);
+  border-radius: var(--r); background: rgba(255,255,255,.08);
+  color: white; font-size: 15px; outline: none;
+  transition: border-color .2s;
+}
+.newsletter-input::placeholder { color: rgba(255,255,255,.4); }
+.newsletter-input:focus { border-color: rgba(255,255,255,.5); }
+.newsletter-btn {
+  background: var(--yellow); color: var(--maroon);
+  padding: 16px 28px; border-radius: var(--r);
+  font-size: 15px; font-weight: 700;
+  transition: all .3s var(--ease); white-space: nowrap;
+}
+.newsletter-btn:hover { transform: scale(1.04); box-shadow: 0 4px 16px var(--yellow-glow); }
+
+/* ── Meal Planner ── */
+.planner-section { background: var(--green); color: white; text-align: center; padding: 100px 48px; }
+.planner-inner { max-width: 500px; margin: 0 auto; }
+.planner-img {
+  width: 100%; max-width: 360px; margin: 0 auto 28px;
+  border-radius: var(--rl); overflow: hidden; box-shadow: var(--s-lg);
+}
+.planner-img img { width: 100%; height: auto; }
+.planner-cal {
+  background: var(--bg-primary); border-radius: var(--rl);
+  padding: 16px; box-shadow: var(--s-lg); margin: 28px auto 0; max-width: 420px;
+}
+.planner-cal iframe { width: 100%; height: 250px; border-radius: var(--r); border: 1px solid var(--border); }
+.planner-section .section-title { color: white; }
+.planner-section .section-label { color: rgba(255,255,255,.45); }
+.planner-section .section-label::before { background: rgba(255,255,255,.25); }
+
+/* ── Sign Up ── */
+.signup-section { background: var(--maroon); display: flex; align-items: center; justify-content: center; padding: 100px 40px; }
+.signup-card {
+  background: var(--cream); width: 100%; max-width: 480px;
+  padding: 48px 40px; border-radius: var(--rl); box-shadow: var(--s-xl);
+}
+[data-theme="dark"] .signup-card { background: var(--bg-secondary); }
+.signup-card h2 {
+  font-family: var(--font-h); font-size: 34px; font-weight: 700;
+  text-align: center; color: var(--maroon); margin-bottom: 6px;
+}
+[data-theme="dark"] .signup-card h2 { color: var(--text-primary); }
+.signup-card .signup-sub { text-align: center; color: var(--text-secondary); margin-bottom: 32px; font-size: 15px; }
+.signup-field { margin-bottom: 20px; }
+.signup-field label { display: block; font-size: 14px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px; }
+.signup-field input {
+  width: 100%; padding: 16px 18px; border: 1.5px solid var(--border);
+  border-radius: var(--r); font-size: 15px; outline: none;
+  background: var(--bg-primary); color: var(--text-primary);
+  transition: border-color .2s, box-shadow .2s;
+}
+.signup-field input:focus { border-color: var(--yellow); box-shadow: 0 0 0 3px var(--yellow-glow); }
+.signup-btn {
+  width: 100%; background: var(--yellow); color: var(--maroon);
+  padding: 16px; border-radius: var(--r);
+  font-size: 17px; font-weight: 700; margin-top: 8px;
+  transition: all .3s var(--ease);
+}
+.signup-btn:hover { background: #e5ad00; transform: translateY(-2px); box-shadow: 0 6px 20px var(--yellow-glow); }
+.signup-terms { text-align: center; font-size: 12px; color: var(--text-secondary); margin-top: 20px; line-height: 1.6; }
+.signup-terms a { color: var(--maroon); font-weight: 600; }
+[data-theme="dark"] .signup-terms a { color: var(--yellow); }
+
+/* ── Contact ── */
+.contact-row {
+  display: flex; align-items: center; gap: 16px;
+  background: rgba(255,255,255,.08); padding: 20px 24px;
+  border-radius: var(--r); margin-bottom: 12px; text-align: left;
+  max-width: 500px; margin-left: auto; margin-right: auto;
+  transition: all .3s var(--ease);
+}
+.contact-row:hover { background: rgba(255,255,255,.14); transform: translateX(4px); }
+.contact-row .material-symbols-outlined { font-size: 24px; flex-shrink: 0; }
+.contact-row-info { flex: 1; }
+.contact-row-info p:first-child { font-size: 13px; font-weight: 600; opacity: .65; }
+.contact-row-info p:last-child { font-size: 15px; }
+.contact-action {
+  font-size: 13px; font-weight: 700; padding: 8px 20px;
+  border-radius: var(--rf); flex-shrink: 0; transition: all .3s;
+}
+.contact-action.green { background: var(--green); color: white; }
+.contact-action.green:hover { background: var(--green-deep); }
+.contact-action.yellow { color: var(--yellow); }
+.social-icons { display: flex; justify-content: center; gap: 20px; margin-top: 36px; }
+.social-icon {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: rgba(255,255,255,.08);
+  display: flex; align-items: center; justify-content: center;
+  transition: all .4s var(--ease);
+}
+.social-icon:hover {
+  background: var(--yellow); color: var(--maroon);
+  transform: translateY(-4px) scale(1.08);
+}
+.social-icon .material-symbols-outlined { font-size: 24px; }
+
+/* ── CTA ── */
+.cta-section { text-align: center; padding: 120px 48px; background: linear-gradient(180deg, var(--bg-primary), var(--cream)); }
+[data-theme="dark"] .cta-section { background: linear-gradient(180deg, var(--bg-primary), var(--bg-secondary)); }
+.cta-title {
+  font-family: var(--font-h);
+  font-size: clamp(36px, 4.5vw, 58px);
+  font-weight: 700; color: var(--maroon); margin-bottom: 18px;
+}
+[data-theme="dark"] .cta-title { color: var(--text-primary); }
+.cta-desc { font-size: 17px; color: var(--text-secondary); max-width: 480px; margin: 0 auto 44px; line-height: 1.75; }
+
+/* ── Footer ── */
+.footer { background: var(--red); color: white; text-align: center; padding: 64px 40px 36px; }
+[data-theme="dark"] .footer { background: var(--nav-bg); }
+.footer-logo {
+  font-family: var(--font-h); font-size: 28px; font-weight: 700;
+  margin-bottom: 20px; display: flex; align-items: center;
+  justify-content: center; gap: 8px;
+}
+.footer-links { display: flex; justify-content: center; gap: 28px; margin-bottom: 24px; flex-wrap: wrap; }
+.footer-links a { font-size: 14px; font-weight: 500; color: rgba(255,255,255,.75); transition: color .2s; }
+.footer-links a:hover { color: white; }
+.footer-social { display: flex; justify-content: center; gap: 16px; margin-bottom: 28px; }
+.footer-social a { color: rgba(255,255,255,.7); transition: all .3s; }
+.footer-social a:hover { color: white; transform: translateY(-3px); }
+.footer-social a .material-symbols-outlined { font-size: 26px; }
+.footer-copy { font-size: 13px; color: rgba(255,255,255,.35); }
+
+/* ── WhatsApp ── */
+.whatsapp-btn {
+  position: fixed; bottom: 28px; right: 28px; z-index: 90;
+  width: 60px; height: 60px; border-radius: 50%;
+  background: #25D366; color: white;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 28px rgba(37,211,102,.4);
+  transition: all .3s var(--ease);
+  animation: bounceIn .6s var(--ease) 2s both;
+}
+.whatsapp-btn:hover { transform: scale(1.12); box-shadow: 0 8px 36px rgba(37,211,102,.5); }
+.whatsapp-btn svg { width: 28px; height: 28px; }
+
+/* ── Back to Top ── */
+.back-top {
+  position: fixed; bottom: 100px; right: 28px; z-index: 90;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--dark); color: white;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--s-md);
+  opacity: 0; transform: translateY(20px);
+  transition: all .4s var(--ease); pointer-events: none;
+}
+.back-top.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+.back-top:hover { transform: translateY(-4px); background: var(--red); }
+.back-top .material-symbols-outlined { font-size: 22px; }
+[data-theme="dark"] .back-top { background: #333; }
+
+/* ── Cookie Banner ── */
+.cookie-banner {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 95;
+  background: var(--dark); color: white;
+  padding: 18px 32px; display: flex;
+  align-items: center; justify-content: center;
+  gap: 20px; flex-wrap: wrap;
+  box-shadow: 0 -4px 24px rgba(0,0,0,.15);
+  animation: fadeUp .5s var(--ease);
+}
+.cookie-banner.hidden { display: none; }
+.cookie-banner p { font-size: 13px; opacity: .8; max-width: 500px; line-height: 1.6; }
+.cookie-accept {
+  background: var(--yellow); color: var(--maroon);
+  padding: 10px 24px; border-radius: var(--r);
+  font-size: 13px; font-weight: 700;
+  transition: all .3s; white-space: nowrap;
+}
+.cookie-accept:hover { transform: scale(1.04); }
+.cookie-decline {
+  background: transparent; color: rgba(255,255,255,.6);
+  padding: 10px 16px; font-size: 13px; font-weight: 600;
+}
+.cookie-decline:hover { color: white; }
+[data-theme="dark"] .cookie-banner { background: #1a1a1a; border-top: 1px solid rgba(255,255,255,.08); }
+
+/* ── Admin ── */
+.admin-page { padding: 90px 40px 60px; max-width: 900px; margin: 0 auto; }
+.admin-back {
+  display: inline-flex; align-items: center; gap: 6px;
+  color: var(--red); font-size: 14px; font-weight: 700;
+  cursor: pointer; margin-bottom: 28px; transition: gap .2s;
+}
+.admin-back:hover { gap: 10px; }
+.admin-login-wrap {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; min-height: 55vh; gap: 20px; text-align: center;
+}
+.admin-login-wrap h2 { font-family: var(--font-h); font-size: 34px; font-weight: 700; color: var(--maroon); }
+[data-theme="dark"] .admin-login-wrap h2 { color: var(--text-primary); }
+.input {
+  width: 100%; padding: 14px 20px; border: 1.5px solid var(--border);
+  border-radius: var(--r); font-size: 15px; outline: none;
+  background: var(--bg-primary); color: var(--text-primary);
+  transition: border-color .2s;
+}
+.input:focus { border-color: var(--yellow); box-shadow: 0 0 0 3px var(--yellow-glow); }
+.input-label { font-size: 13px; font-weight: 700; color: var(--text-primary); }
+.admin-form-box {
+  background: var(--cream); border: 1px solid var(--border);
+  border-radius: var(--rl); padding: 36px; margin-bottom: 32px;
+}
+[data-theme="dark"] .admin-form-box { background: var(--bg-secondary); }
+.admin-form-box h3 { font-family: var(--font-h); font-size: 20px; font-weight: 700; margin-bottom: 24px; color: var(--maroon); }
+[data-theme="dark"] .admin-form-box h3 { color: var(--text-primary); }
+.admin-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.admin-form-full { grid-column: 1 / -1; }
+.emoji-picker {
+  display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px;
+  background: var(--gray-light); border-radius: var(--r); padding: 12px; margin-top: 6px;
+}
+.emoji-opt {
+  font-size: 24px; padding: 8px; cursor: pointer; text-align: center;
+  border-radius: 8px; border: 2px solid transparent; background: none; transition: all .15s;
+}
+.emoji-opt:hover { background: var(--bg-primary); }
+.emoji-opt.active { border-color: var(--red); background: var(--bg-primary); }
+.admin-dish {
+  display: flex; align-items: center; gap: 16px; padding: 18px 20px;
+  background: var(--cream); border: 1px solid var(--border);
+  border-radius: var(--r); margin-bottom: 12px; transition: all .3s;
+}
+[data-theme="dark"] .admin-dish { background: var(--bg-secondary); }
+.admin-dish:hover { box-shadow: var(--s-md); }
+.admin-dish-emoji { font-size: 38px; flex-shrink: 0; }
+.admin-dish-info { flex: 1; }
+.admin-dish-info h4 { font-size: 15px; font-weight: 700; color: var(--maroon); margin-bottom: 4px; }
+[data-theme="dark"] .admin-dish-info h4 { color: var(--text-primary); }
+.admin-dish-info p { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+.admin-dish-tag {
+  display: inline-block; font-size: 10px; font-weight: 700;
+  text-transform: uppercase; padding: 3px 10px;
+  border-radius: var(--rf); letter-spacing: .06em; margin-top: 6px;
+}
+.btn-delete {
+  background: none; border: 1.5px solid #FCA5A5; color: var(--red);
+  padding: 8px 18px; border-radius: var(--rf);
+  font-size: 12px; font-weight: 700; cursor: pointer;
+  transition: all .2s; flex-shrink: 0;
+}
+.btn-delete:hover { background: var(--red-glow); }
+.select {
+  width: 100%; padding: 14px 20px; border: 1.5px solid var(--border);
+  border-radius: var(--r); font-size: 15px; outline: none;
+  background: var(--bg-primary); color: var(--text-primary);
+  appearance: none; cursor: pointer;
+}
+.toast {
+  position: fixed; bottom: 32px; left: 50%; transform: translateX(-50%);
+  background: var(--dark); color: white; padding: 14px 32px;
+  border-radius: var(--rf); font-size: 14px; font-weight: 600;
+  box-shadow: var(--s-xl); z-index: 200; animation: fadeUp .4s var(--ease);
+}
+[data-theme="dark"] .toast { background: #333; }
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-img-wrap { max-height: 400px; }
+  .how-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonials-grid { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+  .pricing-grid { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; }
+  .price-card.featured { transform: none; }
+  .price-card.featured:hover { transform: translateY(-8px); }
+  .nav-center, .nav-right .nav-admin { display: none; }
+  .hamburger { display: flex; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-item.tall { grid-row: span 1; }
+  .stats-strip { gap: 40px; flex-wrap: wrap; }
+}
+@media (max-width: 640px) {
+  .section { padding: 80px 24px; }
+  .nav { padding: 0 20px; height: 60px; }
+  .hero { padding: 120px 24px 60px; background-attachment: scroll; }
+  .how-grid { grid-template-columns: 1fr; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .pricing-inner { padding: 80px 24px; }
+  .about-inner { padding: 80px 24px; }
+  .newsletter-form { flex-direction: column; }
+  .admin-form-grid { grid-template-columns: 1fr; }
+  .deadlines-boxes { flex-direction: column; align-items: center; }
+  .footer-links { flex-direction: column; gap: 12px; }
+  .stats-strip { gap: 32px; padding: 56px 24px; }
+  .stat-num { font-size: 40px; }
+  .botd-content { padding: 28px 24px 60px; }
+  .botd-header { padding: 48px 24px 0; }
+  .signup-card { padding: 36px 24px; }
+  .cookie-banner { padding: 16px 20px; }
+  .delivery-bar { font-size: 12px; }
+  .hero-scroll-hint { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div class="loader" id="loader">
+  <div class="loader-bowl">🍛</div>
+  <div class="loader-text">Indi Bowl</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- Nav -->
+<nav class="nav" id="mainNav">
+  <a class="nav-logo" onclick="showPage('home');window.scrollTo({top:0,behavior:'smooth'})"><span class="material-symbols-outlined">rice_bowl</span> Indi Bowl</a>
+  <div class="nav-center">
+    <a class="nav-link" href="#about" data-section="about">Our Story</a>
+    <a class="nav-link" href="#how" data-section="how">How It Works</a>
+    <a class="nav-link" href="#menu" data-section="menu">Menu</a>
+    <a class="nav-link" href="#pricing" data-section="pricing">Pricing</a>
+    <a class="nav-link" href="#faq" data-section="faq">FAQ</a>
+    <a class="nav-link" href="#contact" data-section="contact">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="nav-theme" onclick="toggleTheme()" title="Toggle dark mode"><span class="material-symbols-outlined" id="themeIcon">dark_mode</span></button>
+    <button class="nav-admin" onclick="showPage('admin')">Admin</button>
+    <a class="nav-cta" href="https://forms.gle/dGPpWQfqdXBbohow9" target="_blank">Order Now →</a>
+  </div>
+  <button class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- Delivery Status Bar -->
+<div class="delivery-bar" id="deliveryBar">
+  <span class="material-symbols-outlined">local_shipping</span>
+  <span id="deliveryText"></span>
+  <button class="delivery-bar-close" onclick="document.getElementById('deliveryBar').classList.add('hidden')"><span class="material-symbols-outlined" style="font-size:18px">close</span></button>
+</div>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">Our Story</a>
+  <a href="#how" onclick="closeMobile()">How It Works</a>
+  <a href="#menu" onclick="closeMobile()">Menu</a>
+  <a href="#pricing" onclick="closeMobile()">Pricing</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="#" onclick="closeMobile();showPage('admin')">Admin</a>
+  <a class="btn-primary" style="text-align:center;justify-content:center;margin-top:8px" href="https://forms.gle/dGPpWQfqdXBbohow9" target="_blank">Order Now →</a>
+</div>
+
+<div id="homePage">
+
+<!-- Hero Slider -->
+<section class="hero" id="hero" style="background-image:none;background:var(--dark)">
+  <!-- Background Images -->
+  <div class="hero-bg active" style="background-image:url('https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1600&h=900&fit=crop')"></div>
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=1600&h=900&fit=crop')"></div>
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=1600&h=900&fit=crop')"></div>
+
+  <div class="hero-inner">
+    <div class="hero-badge" style="position:relative;z-index:3"><div class="hero-badge-dot"></div> Amsterdam · Tuesdays &amp; Thursdays</div>
+    <div class="hero-slides">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" data-slide="0">
+        <h1>elke dag vers gemaakt</h1>
+        <p class="hero-sub">plantaardig, voedzaam &amp; lekker — fresh vegan and vegetarian bowls, cooked every morning, delivered to your doorstep.</p>
+        <div class="hero-actions"><a class="btn-primary" href="https://forms.gle/dGPpWQfqdXBbohow9" target="_blank">Get Started →</a><a class="btn-secondary" href="#how">Learn More</a></div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero-slide" data-slide="1">
+        <h1>Bowl of the Day</h1>
+        <p class="hero-sub">Every bowl = main dish + basmati rice + fresh salad. 500g or 600g of balanced nutrition, cooked fresh in Amsterdam.</p>
+        <div class="hero-actions"><a class="btn-primary" href="#menu">See This Week's Menu</a><a class="btn-secondary" href="#pricing">View Pricing</a></div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero-slide" data-slide="2">
+        <h1>First Bowl Free!</h1>
+        <p class="hero-sub">Use code INDI2024 on your first order. No subscriptions, no commitments — just real food for your busiest days.</p>
+        <div class="hero-actions"><a class="btn-primary" href="https://forms.gle/dGPpWQfqdXBbohow9" target="_blank">Claim Your Free Bowl</a><a class="btn-secondary" href="#about">Our Story</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slider Navigation -->
+  <button class="hero-nav-arrow prev" onclick="changeSlide(-1)"><span class="material-symbols-outlined">chevron_left</span></button>
+  <button class="hero-nav-arrow next" onclick="changeSlide(1)"><span class="material-symbols-outlined">chevron_right</span></button>
+  <div class="hero-dots">
+    <span class="active" onclick="goToSlide(0)"></span>
+    <span onclick="goToSlide(1)"></span>
+    <span onclick="goToSlide(2)"></span>
+  </div>
+  <div class="hero-scroll-hint"><span class="material-symbols-outlined">expand_more</span></div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-strip"><div class="marquee-track"><span>Fresh Daily</span><span class="marquee-dot"></span><span>100% Vegetarian</span><span class="marquee-dot"></span><span>Amsterdam Delivery</span><span class="marquee-dot"></span><span>No Subscriptions</span><span class="marquee-dot"></span><span>Pay As You Go</span><span class="marquee-dot"></span><span>Balanced Nutrition</span><span class="marquee-dot"></span><span>Soulful Taste</span><span class="marquee-dot"></span><span>Fresh Daily</span><span class="marquee-dot"></span><span>100% Vegetarian</span><span class="marquee-dot"></span><span>Amsterdam Delivery</span><span class="marquee-dot"></span><span>No Subscriptions</span><span class="marquee-dot"></span><span>Pay As You Go</span><span class="marquee-dot"></span><span>Balanced Nutrition</span><span class="marquee-dot"></span><span>Soulful Taste</span><span class="marquee-dot"></span></div></div>
+
+<!-- Stats -->
+<section class="stats-strip">
+  <div class="stat-item reveal"><div class="stat-num" data-target="500">0</div><div class="stat-label">Bowls Delivered</div></div>
+  <div class="stat-item reveal stagger-2"><div class="stat-num" data-target="200">0</div><div class="stat-label">Happy Customers</div></div>
+  <div class="stat-item reveal stagger-3"><div class="stat-num" data-target="50">0</div><div class="stat-label">Unique Recipes</div></div>
+  <div class="stat-item reveal stagger-4"><div class="stat-num" data-target="100">0</div><div class="stat-label">% Plant Based</div></div>
+</section>
+
+<!-- As Seen On -->
+<div class="logos-strip">
+  <div class="logos-title reveal">Trusted by Amsterdam's food lovers</div>
+  <div class="logos-row reveal stagger-2">
+    <span>Amsterdam Food Guide</span>
+    <span>VeganNL</span>
+    <span>Het Parool</span>
+    <span>Time Out Amsterdam</span>
+    <span>Foodie Weekly</span>
+  </div>
+</div>
+
+<!-- About -->
+<section class="about-section" id="about"><div class="about-inner"><div class="about-grid">
+  <div class="about-img-wrap reveal-left"><img class="about-img" src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&h=750&fit=crop" alt="Cooking Indian Food" onerror="this.style.background='var(--beige)';this.style.display='flex';this.outerHTML='<div style=&quot;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--beige);font-size:100px&quot;>👨‍🍳</div>'"><div class="about-img-overlay">Born from craving home-cooked flavour</div></div>
+  <div class="about-content reveal-right">
+    <div class="section-label">Our Story</div><div class="section-title">Born in a small<br>Amsterdam kitchen.</div>
+    <p class="about-text">Indi Bowl started from a simple desire: to enjoy the authentic, comforting taste of home-cooked meals without spending hours in the kitchen. Two friends passionate about wholesome food missed the vibrant flavours of vegetarian and vegan dishes from their childhoods.</p>
+    <p class="about-text">Our mission is to make healthy, delicious, and planet-friendly food accessible to everyone. Every bowl is cooked fresh in the morning using wholesome ingredients and traditional Indian recipes passed down through generations.</p>
+    <p class="about-text" style="font-style:italic;color:var(--maroon)">Elke dag vers gemaakt.</p>
+    <div class="about-values">
+      <div class="about-value"><div class="about-value-icon"><span class="material-symbols-outlined">potted_plant</span></div> Local Sourcing</div>
+      <div class="about-value"><div class="about-value-icon"><span class="material-symbols-outlined">recycling</span></div> Eco Packaging</div>
+      <div class="about-value"><div class="about-value-icon"><span class="material-symbols-outlined">electric_bike</span></div> Zero Emission</div>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- How It Works -->
+<section class="how-section" id="how"><div class="section">
+  <div class="reveal"><div class="section-label">How It Works</div><div class="section-title">Four simple steps.</div><div class="section-desc">No subscriptions. No commitments. Just great food when you need it.</div></div>
+  <div class="how-grid">
+    <div class="how-card tilt-card reveal stagger-1"><div class="how-card-icon"><span class="material-symbols-outlined">person_add</span></div><div class="how-num">01</div><h3>Sign Up</h3><p>Create an account and join our WhatsApp group for weekly menu updates.</p></div>
+    <div class="how-card tilt-card reveal stagger-2"><div class="how-card-icon"><span class="material-symbols-outlined">edit_note</span></div><div class="how-num">02</div><h3>Place Your Order</h3><p>Fill the form — bowl size, meal time, delivery address, allergen info.</p></div>
+    <div class="how-card tilt-card reveal stagger-3"><div class="how-card-icon"><span class="material-symbols-outlined">check_circle</span></div><div class="how-num">03</div><h3>Confirm &amp; Pay</h3><p>Receive a Tikkie payment link one day before. Quick and easy.</p></div>
+    <div class="how-card tilt-card reveal stagger-4"><div class="how-card-icon"><span class="material-symbols-outlined">restaurant</span></div><div class="how-num">04</div><h3>Enjoy!</h3><p>Freshly cooked food arrives at your doorstep. Open, eat, enjoy.</p></div>
+  </div>
+  <div style="text-align:center;margin-top:44px" class="reveal"><a href="https://forms.gle/dGPpWQfqdXBbohow9" target="_blank" style="background:var(--green);color:white;padding:16px 36px;border-radius:var(--r);font-size:16px;font-weight:700;display:inline-flex;transition:all .3s var(--ease)">Sign Up Now</a></div>
+</div></section>
+
+<!-- Menu -->
+<section id="menu"><div class="section">
+  <div class="reveal"><div class="section-label">This Week's Menu</div><div class="section-title">Every bowl, a complete meal.</div><div class="section-desc">A new curry, rice and salad every day — 500g or 600g of pure nourishment.</div></div>
+  <div class="menu-grid" id="menuGrid"></div>
+</div></section>
+
+<!-- Gallery -->
+<section class="gallery-section" id="gallery"><div class="section section-center">
+  <div class="reveal"><div class="section-label">Fresh From Our Kitchen</div><div class="section-title">Made with love, served with soul.</div><div class="section-desc">Every bowl tells a story — heritage recipes, fresh ingredients, and flavours like home.</div></div>
+  <div class="gallery-grid reveal stagger-2">
+    <div class="gallery-item tall"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&h=600&fit=crop" alt="Curry"><div class="gallery-overlay">Paneer Tikka Masala</div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&h=300&fit=crop" alt="Chana"><div class="gallery-overlay">Chana Masala</div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&h=300&fit=crop" alt="Dal"><div class="gallery-overlay">Dal Tadka</div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=400&h=300&fit=crop" alt="Spices"><div class="gallery-overlay">Fresh Spices</div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=400&h=300&fit=crop" alt="Rajma"><div class="gallery-overlay">Rajma Curry</div></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400&h=300&fit=crop" alt="Aloo"><div class="gallery-overlay">Aloo Gobi</div></div>
+  </div>
+</div></section>
+
+<!-- Bowl of the Day -->
+<section class="botd-section" id="bowlofday">
+  <div class="botd-header reveal"><div class="section-label">Featured</div><div class="section-title">Bowl of the Day</div><p style="color:rgba(255,255,255,.65);font-size:16px;margin-top:8px">A new curry, rice and salad every day</p></div>
+  <div class="botd-content">
+    <div class="botd-scroll">
+      <div class="botd-card tilt-card reveal"><div class="botd-card-img"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500&h=350&fit=crop" alt="Chickpea"></div><div class="botd-card-body"><h3>Spicy Chickpea Curry Bowl</h3><p>Delicious and healthy with spicy chickpea curry, fresh salad, and fluffy rice.</p><button class="botd-add-btn" onclick="window.open('https://forms.gle/dGPpWQfqdXBbohow9','_blank')">Order This Bowl</button></div></div>
+      <div class="botd-card tilt-card reveal stagger-2"><div class="botd-card-img"><img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&h=350&fit=crop" alt="Lentil"></div><div class="botd-card-body"><h3>Hearty Lentil &amp; Veggie Bowl</h3><p>Warming spiced lentils and seasonal vegetables, perfect for a chilly day.</p><button class="botd-add-btn" onclick="window.open('https://forms.gle/dGPpWQfqdXBbohow9','_blank')">Order This Bowl</button></div></div>
+      <div class="botd-card tilt-card reveal stagger-3"><div class="botd-card-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=350&fit=crop" alt="Tofu"></div><div class="botd-card-body"><h3>Spicy Tofu &amp; Quinoa Bowl</h3><p>Vibrant salad bowl with spicy tofu and quinoa, fresh herbs and dressing.</p><button class="botd-add-btn" onclick="window.open('https://forms.gle/dGPpWQfqdXBbohow9','_blank')">Order This Bowl</button></div></div>
+    </div>
+    <div class="botd-extras-title reveal">Add a Little Extra?</div>
+    <div class="reveal stagger-2">
+      <div class="botd-extra"><img class="botd-extra-img" src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=200&h=200&fit=crop" alt="Lassi"><div class="botd-extra-info"><h4>Fresh Mango Lassi</h4><span>€3.50</span></div><button class="botd-extra-btn">Add</button></div>
+      <div class="botd-extra"><img class="botd-extra-img" src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=200&h=200&fit=crop" alt="Brownie"><div class="botd-extra-info"><h4>Vegan Chocolate Brownie</h4><span>€2.75</span></div><button class="botd-extra-btn">Add</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="pricing-section" id="pricing"><div class="pricing-inner">
+  <div class="reveal"><div class="section-label">Simple Pricing</div><div class="section-title">Pay as you go.</div><div class="section-desc">No subscriptions. Order when you need it, skip when you don't.</div></div>
+  <div class="pricing-grid">
+    <div class="price-card tilt-card reveal"><div class="price-label">Regular Bowl</div><div class="price-amount">€11.35<span> /bowl</span></div><div class="price-detail">500g — Perfect single serving</div><div class="price-features"><div class="price-feature"><span style="color:var(--yellow);font-weight:700">✓</span> Main dish</div><div class="price-feature"><span style="color:var(--yellow);font-weight:700">✓</span> Basmati rice</div><div class="price-feature"><span style="color:var(--yellow);font-weight:700">✓</span> Fresh salad</div><div class="price-feature"><span style="color:var(--yellow);font-weight:700">✓</span> Cooked fresh daily</div></div></div>
+    <div class="price-card featured tilt-card reveal stagger-2"><div class="price-label">Large Bowl — Popular</div><div class="price-amount">€12.35<span> /bowl</span></div><div class="price-detail">600g — Extra hungry? We got you.</div><div class="price-features"><div class="price-feature"><span style="color:rgba(255,255,255,.9);font-weight:700">✓</span> Main dish</div><div class="price-feature"><span style="color:rgba(255,255,255,.9);font-weight:700">✓</span> Basmati rice</div><div class="price-feature"><span style="color:rgba(255,255,255,.9);font-weight:700">✓</span> Fresh salad</div><div class="price-feature"><span style="color:rgba(255,255,255,.9);font-weight:700">✓</span> 20% more food</div></div></div>
+    <div class="price-card tilt-card reveal stagger-3"><div class="price-label">Delivery</div><div class="price-amount">€3<span> /order</span></div><div class="price-detail">Fresh across Amsterdam</div><div class="price-features"><div class="price-feature"><span style="color:var(--yellow);font-weight:700">✓</span> Same-day delivery</div><div class="price-feature"><span style="color:var(--yellow);font-weight:700">✓</span> Tue &amp; Thu</div><div class="price-feature"><span style="color:var(--yellow);font-weight:700">✓</span> Door-to-door</div><div class="price-feature"><span style="color:var(--yellow);font-weight:700">✓</span> Eco-friendly packaging</div></div></div>
+  </div>
+</div></section>
+
+<!-- Promo -->
+<section class="promo-section"><div class="promo-inner reveal-scale">
+  <div class="promo-bowl"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=400&fit=crop" alt="Indi Bowl" onerror="this.outerHTML='<div style=&quot;width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:80px&quot;>🍛</div>'"></div>
+  <div class="promo-title">First Bowl Free!</div><div class="promo-desc">Sign up this week and get your first bowl on us.</div>
+  <div class="promo-code"><span>INDI2024</span></div><br>
+  <a href="https://forms.gle/dGPpWQfqdXBbohow9" target="_blank" class="btn-primary" style="font-size:18px;padding:18px 44px">Order Now</a>
+</div></section>
+
+<!-- Deadlines -->
+<section><div class="section section-center">
+  <div class="reveal"><div class="section-label">Ordering Deadlines</div><div class="section-title">Don't miss the window.</div><div class="section-desc">Orders close 24 hours before delivery. Payment via Tikkie is sent the day before.</div></div>
+  <div class="deadlines-boxes"><div class="deadline-box tilt-card reveal"><div class="deadline-label">Tuesday Delivery</div><div class="deadline-day">Monday</div><div class="deadline-time">by 10:00 AM</div></div><div class="deadline-box tilt-card reveal stagger-2"><div class="deadline-label">Thursday Delivery</div><div class="deadline-day">Wednesday</div><div class="deadline-time">by 10:00 AM</div></div></div>
+</div></section>
+
+<!-- Testimonials -->
+<section class="testimonials-section" id="testimonials"><div class="section section-center">
+  <div class="reveal"><div class="section-label">What Our Customers Say</div><div class="section-title">Loved across Amsterdam.</div><div class="section-desc">Don't take our word for it — hear from the people who eat with us every week.</div></div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card tilt-card reveal"><div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=160&h=160&fit=crop" alt="Sarah"></div><div class="testimonial-stars"><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span></div><p class="testimonial-text">"I love the variety and freshness of the bowls. So convenient and delicious! A total game-changer for my busy lifestyle."</p><p class="testimonial-name">Sarah J.</p></div>
+    <div class="testimonial-card tilt-card reveal stagger-2"><div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=160&h=160&fit=crop" alt="Mark"></div><div class="testimonial-stars"><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 0">star_half</span></div><p class="testimonial-text">"Indi Bowl has made my lunchtimes so much easier and healthier. The taste is incredible, and I feel great after eating."</p><p class="testimonial-name">Mark T.</p></div>
+    <div class="testimonial-card tilt-card reveal stagger-3"><div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=160&h=160&fit=crop" alt="Emily"></div><div class="testimonial-stars"><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span></div><p class="testimonial-text">"The best vegan bowls in Amsterdam! I'm hooked on the flavors and the quality of the ingredients. Highly recommend!"</p><p class="testimonial-name">Emily R.</p></div>
+  </div>
+  <div class="reveal stagger-4" style="margin-top:48px"><a href="https://forms.gle/dGPpWQfqdXBbohow9" target="_blank" style="background:white;color:var(--green);padding:16px 36px;border-radius:var(--r);font-size:16px;font-weight:700;box-shadow:var(--s-md);display:inline-flex;transition:all .3s var(--ease)">Try Indi Bowl</a></div>
+</div></section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq"><div class="section section-center">
+  <div class="reveal"><div class="section-label">Questions? Answered.</div><div class="section-title">Frequently asked.</div><div class="section-desc">Everything you need to know about ordering with Indi Bowl.</div></div>
+  <div class="faq-list reveal stagger-2">
+    <div class="faq-item" onclick="toggleFaq(this)"><button class="faq-q">How does the ordering work?<span class="material-symbols-outlined">expand_more</span></button><div class="faq-a"><p>Every Friday we post the coming week's menu and order form. Fill it out with your bowl size, meal time, delivery address and allergen info. We send a Tikkie payment link 1 day before delivery. Simple pay-as-you-go.</p></div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><button class="faq-q">Delivery options and schedule<span class="material-symbols-outlined">expand_more</span></button><div class="faq-a"><p>We deliver on Tuesdays and Thursdays across Amsterdam. Lunch and dinner slots available. Order deadline: Monday 10 AM for Tuesday, Wednesday 10 AM for Thursday.</p></div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><button class="faq-q">Dietary information (allergies, gluten-free)<span class="material-symbols-outlined">expand_more</span></button><div class="faq-a"><p>All our bowls are 100% vegan or vegetarian. We offer gluten-free options for most bowls. Our order form includes allergen fields. For severe allergies, reach out on WhatsApp.</p></div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><button class="faq-q">What's included in every bowl?<span class="material-symbols-outlined">expand_more</span></button><div class="faq-a"><p>Every bowl comes with a main dish, basmati rice, and a fresh garden salad. Regular (500g) €11.35, Large (600g) €12.35. Delivery €3 per order.</p></div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><button class="faq-q">Payment and billing<span class="material-symbols-outlined">expand_more</span></button><div class="faq-a"><p>We send a Tikkie payment link one day before delivery. We also accept iDEAL. No recurring charges — you only pay when you order.</p></div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><button class="faq-q">Can I cancel my order?<span class="material-symbols-outlined">expand_more</span></button><div class="faq-a"><p>You can cancel before the order window closes. After that, you'll still be charged — the food is already planned. Please order mindfully.</p></div></div>
+  </div>
+</div></section>
+
+<!-- Newsletter -->
+<section class="newsletter-section"><div class="newsletter-inner reveal">
+  <div class="newsletter-title">Get the weekly menu drop.</div><div class="newsletter-desc">Be the first to see every Friday's new menu. No spam, just delicious updates.</div>
+  <div class="newsletter-form"><input class="newsletter-input" type="email" id="newsletterEmail" placeholder="your@email.com"><button class="newsletter-btn" onclick="subscribeNewsletter()">Subscribe</button></div>
+</div></section>
+
+<!-- Meal Planner -->
+<section class="planner-section" id="planner"><div class="planner-inner reveal">
+  <div class="section-label" style="justify-content:center">Plan Ahead</div>
+  <div class="section-title" style="color:white">Meal Planner</div>
+  <p style="color:rgba(255,255,255,.65);font-size:16px;margin-top:8px;margin-bottom:28px">See your upcoming Indi Bowl deliveries directly in your Google Calendar.</p>
+  <div class="planner-img"><img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&h=400&fit=crop" alt="Meal Planning Calendar" onerror="this.outerHTML='<div style=&quot;width:100%;height:250px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.1);border-radius:var(--rl);font-size:64px&quot;>📅</div>'"></div>
+  <div class="planner-cal"><iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=Europe%2FAmsterdam&title=Indi%20Bowl&color=%230B8043" style="border:1px solid #ddd"></iframe></div>
+  <a href="#" style="display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:var(--dark-soft);padding:16px 32px;border-radius:var(--rf);font-size:16px;font-weight:700;margin-top:28px;box-shadow:var(--s-md);transition:all .3s var(--ease)"><span class="material-symbols-outlined" style="font-size:20px">calendar_month</span> Sync with Google Calendar</a>
+</div></section>
+
+<!-- Sign Up -->
+<section class="signup-section" id="signup"><div class="signup-card reveal-scale">
+  <h2>Create Your Account</h2>
+  <p class="signup-sub">Let's get you started with delicious, healthy bowls.</p>
+  <div class="signup-field"><label>Full Name</label><input type="text" placeholder="Enter your full name"></div>
+  <div class="signup-field"><label>Email Address</label><input type="email" placeholder="Enter your email address"></div>
+  <div class="signup-field"><label>Password</label><input type="password" placeholder="Enter your password"></div>
+  <div class="signup-field"><label>Confirm Password</label><input type="password" placeholder="Confirm your password"></div>
+  <button class="signup-btn" onclick="showToast('🎉 Account feature coming soon! For now, order via the form.')">Create Account</button>
+  <p class="signup-terms">By creating an account, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+</div></section>
+
+<!-- Contact -->
+<section id="contact" style="background:var(--maroon);padding:100px 48px;color:white">
+  <div style="max-width:600px;margin:0 auto;text-align:center" class="reveal">
+    <div class="section-label" style="color:rgba(255,255,255,.4);justify-content:center">Stay Connected</div>
+    <h2 style="font-family:var(--font-h);font-size:38px;font-weight:700;color:white;margin-bottom:8px">Get in Touch</h2>
+    <p style="color:rgba(255,255,255,.55);margin-bottom:36px;font-size:15px">We'd love to hear from you.</p>
+    <div class="contact-row"><span class="material-symbols-outlined">email</span><div class="contact-row-info"><p>Email</p><p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5e363b3232311e37303a373c312932703d3133">[email&#160;protected]</a></p></div><a class="contact-action yellow" href="/cdn-cgi/l/email-protection#7f171a1313103f16111b161d100813511c1012">Email</a></div>
+    <div class="contact-row"><span class="material-symbols-outlined">sms</span><div class="contact-row-info"><p>WhatsApp</p><p>+31 6 12345678</p></div><a class="contact-action green" href="https://wa.me/31612345678" target="_blank">Chat</a></div>
+    <div style="margin-top:44px"><p style="color:rgba(255,255,255,.45);font-size:14px;font-weight:600;margin-bottom:18px">Follow Our Journey</p></div>
+    <div class="social-icons"><a class="social-icon" href="https://instagram.com/indibowl" target="_blank"><span class="material-symbols-outlined">photo_camera</span></a><a class="social-icon" href="#"><span class="material-symbols-outlined">group</span></a><a class="social-icon" href="#"><span class="material-symbols-outlined">play_circle</span></a></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section"><div class="reveal">
+  <div class="section-label" style="justify-content:center">Ready to eat better?</div>
+  <div class="cta-title">Let's choose and eat better,<br>even on the busiest days.</div>
+  <div class="cta-desc">Made for people who want real food without the hassle. Order mindfully — your choice matters.</div>
+  <a class="btn-primary" href="https://forms.gle/dGPpWQfqdXBbohow9" target="_blank" style="font-size:18px;padding:18px 48px">Place Your Order →</a>
+</div></section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-logo"><span class="material-symbols-outlined" style="font-size:28px">rice_bowl</span> Indi Bowl</div>
+  <div class="footer-links"><a href="#about">About Us</a><a href="#how">How It Works</a><a href="#menu">Menu</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a><a href="#">Terms</a><a href="#">Privacy</a></div>
+  <div class="footer-social"><a href="https://instagram.com/indibowl" target="_blank"><span class="material-symbols-outlined">photo_camera</span></a><a href="https://wa.me/31612345678" target="_blank"><span class="material-symbols-outlined">sms</span></a><a href="#"><span class="material-symbols-outlined">play_circle</span></a></div>
+  <div class="footer-copy">© 2026 Indi Bowl · Amsterdam · Made with 🪷 and a whole lot of spice</div>
+</footer>
+</div><!-- end homePage -->
+<!-- Admin Page -->
+<div id="adminPage" style="display:none"><div class="admin-page">
+  <a class="admin-back" onclick="showPage('home')">← Back to Website</a>
+  <div id="adminLogin" class="admin-login-wrap">
+    <div style="font-size:52px">🔐</div><h2>Admin Access</h2><p style="color:var(--text-secondary);font-size:15px">Enter your admin key to manage the weekly menu.</p>
+    <div style="max-width:340px;width:100%"><input class="input" type="password" id="adminKeyInput" placeholder="Enter admin key..." onkeydown="if(event.key==='Enter')tryAdminLogin()"><button class="btn-primary" style="width:100%;justify-content:center;margin-top:14px" onclick="tryAdminLogin()">Unlock Admin Panel</button></div>
+  </div>
+  <div id="adminPanel" style="display:none">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:36px;flex-wrap:wrap;gap:16px">
+      <div><h2 style="font-family:var(--font-h);font-size:30px;font-weight:700;color:var(--maroon)">Menu Manager</h2><p style="color:var(--text-secondary);font-size:14px;margin-top:4px" id="adminCount"></p></div>
+      <button style="background:none;border:1.5px solid var(--border);padding:10px 24px;border-radius:var(--r);font-weight:600;color:var(--text-primary)" onclick="logoutAdmin()">Log Out</button>
+    </div>
+    <div class="admin-form-box"><h3>➕ Add New Dish</h3>
+      <div class="admin-form-grid">
+        <div style="display:flex;flex-direction:column;gap:6px"><label class="input-label">Dish Name *</label><input class="input" id="dishName" placeholder="e.g., Paneer Tikka Masala Bowl"></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><label class="input-label">Tag</label><select class="input select" id="dishTag"><option value="Vegan">Vegan</option><option value="Bestseller">Bestseller</option><option value="New">New</option><option value="Spicy">Spicy</option><option value="">No Tag</option></select></div>
+        <div style="display:flex;flex-direction:column;gap:6px" class="admin-form-full"><label class="input-label">Description</label><input class="input" id="dishDesc" placeholder="Short description..."></div>
+        <div style="display:flex;flex-direction:column;gap:6px" class="admin-form-full"><label class="input-label">Image URL (optional)</label><input class="input" id="dishImage" placeholder="https://..."></div>
+        <div style="display:flex;flex-direction:column;gap:6px" class="admin-form-full"><label class="input-label">Or Choose Emoji Icon</label><div class="emoji-picker" id="emojiPicker"></div></div>
+      </div>
+      <button class="btn-primary" style="margin-top:24px" onclick="addDish()">+ Add to This Week's Menu</button>
+    </div>
+    <h3 style="font-family:var(--font-h);font-size:20px;font-weight:700;margin-bottom:16px;color:var(--maroon)" id="dishListTitle">Current Menu</h3>
+    <div id="adminDishList"></div>
+    <div style="margin-top:32px;padding:24px;background:var(--yellow-light);border-radius:var(--r)"><p style="font-size:14px;font-weight:700;color:var(--maroon);margin-bottom:8px">💡 Quick Tips</p><p style="font-size:13px;color:var(--text-secondary);line-height:1.7">Update the menu every Friday. Changes go live instantly. Admin key: <strong>indibowl2026</strong></p></div>
+  </div>
+</div></div>
+
+<!-- WhatsApp -->
+<a class="whatsapp-btn" href="https://wa.me/31612345678" target="_blank" title="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<!-- Back to Top -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><span class="material-symbols-outlined">arrow_upward</span></button>
+
+<!-- Cookie Banner -->
+<div class="cookie-banner" id="cookieBanner">
+  <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+  <button class="cookie-accept" onclick="acceptCookies()">Accept All</button>
+  <button class="cookie-decline" onclick="declineCookies()">Decline</button>
+</div>
+
+<div class="toast" id="toast" style="display:none"></div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+/* ═══════════════════════════════════════
+   INDI BOWL v3 — JavaScript Engine
+   ═══════════════════════════════════════ */
+
+const ORDER_FORM = 'https://forms.gle/dGPpWQfqdXBbohow9';
+const ADMIN_KEY = 'indibowl2026';
+const STORAGE_KEY = 'indibowl_menu';
+const DEFAULT_MENU = [
+  {id:'1',name:'Paneer Tikka Masala Bowl',desc:'Creamy tomato-spiced paneer with basmati rice & fresh garden salad',tag:'Bestseller',emoji:'🍛',imageUrl:'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500&h=350&fit=crop',cal:'420 kcal',protein:'18g'},
+  {id:'2',name:'Chana Masala Bowl',desc:'Hearty chickpea curry simmered with aromatic spices, rice & crisp salad',tag:'Vegan',emoji:'🥘',imageUrl:'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&h=350&fit=crop',cal:'380 kcal',protein:'14g'},
+  {id:'3',name:'Dal Tadka Bowl',desc:'Yellow lentils tempered with cumin & garlic, served with rice & salad',tag:'Vegan',emoji:'🍲',imageUrl:'https://images.unsplash.com/photo-1574484284002-952d92456975?w=500&h=350&fit=crop',cal:'360 kcal',protein:'16g'},
+  {id:'4',name:'Spicy Tofu & Quinoa Bowl',desc:'Vibrant salad bowl with spicy tofu and quinoa, garnished with fresh herbs',tag:'New',emoji:'🥗',imageUrl:'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=350&fit=crop',cal:'340 kcal',protein:'20g'},
+  {id:'5',name:'Rajma Curry Bowl',desc:'Rich kidney bean curry in onion-tomato gravy with rice & salad',tag:'Vegan',emoji:'🫕',imageUrl:'https://images.unsplash.com/photo-1596797038530-2c107229654b?w=500&h=350&fit=crop',cal:'400 kcal',protein:'15g'},
+];
+const EMOJIS = ['🍛','🥘','🍲','🥗','🫕','🍜','🥙','🧆','🍚','🥣','🫔','🍱','🥡','🌶️','🍝','🥧'];
+let menu = [], selectedEmoji = '🍛', isAdminAuth = false, countersAnimated = false;
+
+// ─── Loading Screen ───
+window.addEventListener('load', () => {
+  setTimeout(() => document.getElementById('loader').classList.add('hidden'), 1800);
+});
+
+// ─── Hero Slider ───
+let currentSlide = 0;
+let slideInterval = null;
+const TOTAL_SLIDES = 3;
+const SLIDE_DURATION = 5000;
+
+function goToSlide(n) {
+  currentSlide = n;
+  const slides = document.querySelectorAll('.hero-slide');
+  const bgs = document.querySelectorAll('.hero-bg');
+  const dots = document.querySelectorAll('.hero-dots span');
+  slides.forEach((s, i) => s.classList.toggle('active', i === n));
+  bgs.forEach((b, i) => b.classList.toggle('active', i === n));
+  dots.forEach((d, i) => d.classList.toggle('active', i === n));
+  resetSlideTimer();
+}
+
+function changeSlide(dir) {
+  let next = (currentSlide + dir + TOTAL_SLIDES) % TOTAL_SLIDES;
+  goToSlide(next);
+}
+
+function resetSlideTimer() {
+  if (slideInterval) clearInterval(slideInterval);
+  slideInterval = setInterval(() => changeSlide(1), SLIDE_DURATION);
+}
+
+// ─── Theme Toggle ───
+function toggleTheme() {
+  const html = document.documentElement;
+  const isDark = html.getAttribute('data-theme') === 'dark';
+  html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  document.getElementById('themeIcon').textContent = isDark ? 'dark_mode' : 'light_mode';
+  localStorage.setItem('ib-theme', isDark ? 'light' : 'dark');
+}
+(function() {
+  const saved = localStorage.getItem('ib-theme');
+  if (saved === 'dark') {
+    document.documentElement.setAttribute('data-theme', 'dark');
+    setTimeout(() => { const i = document.getElementById('themeIcon'); if(i) i.textContent = 'light_mode'; }, 0);
+  }
+})();
+
+// ─── Delivery Status ───
+function updateDeliveryBar() {
+  const d = new Date();
+  const day = d.getDay(); // 0=Sun
+  const el = document.getElementById('deliveryText');
+  if (!el) return;
+  if (day === 0 || day === 1) el.textContent = 'Next delivery: Tuesday! Order by Monday 10 AM';
+  else if (day === 2) el.textContent = "It's delivery day! Your bowl is on its way 🍛";
+  else if (day === 3) el.textContent = 'Next delivery: Thursday! Order by Wednesday 10 AM';
+  else if (day === 4) el.textContent = "It's delivery day! Your bowl is on its way 🍛";
+  else el.textContent = 'Friday menu drop coming soon! Stay tuned 🪷';
+}
+
+// ─── Cookie Banner ───
+function acceptCookies() { document.getElementById('cookieBanner').classList.add('hidden'); localStorage.setItem('ib-cookies','accepted'); }
+function declineCookies() { document.getElementById('cookieBanner').classList.add('hidden'); localStorage.setItem('ib-cookies','declined'); }
+function checkCookies() { if (localStorage.getItem('ib-cookies')) document.getElementById('cookieBanner').classList.add('hidden'); }
+
+// ─── Counter Animation ───
+function animateCounters() {
+  if (countersAnimated) return;
+  document.querySelectorAll('.stat-num[data-target]').forEach(el => {
+    const target = parseInt(el.dataset.target);
+    const suffix = el.closest('.stat-item').querySelector('.stat-label').textContent.includes('%') ? '%' : '+';
+    let current = 0;
+    const step = target / 40;
+    const timer = setInterval(() => {
+      current += step;
+      if (current >= target) { current = target; clearInterval(timer); }
+      el.textContent = Math.floor(current) + suffix;
+    }, 30);
+  });
+  countersAnimated = true;
+}
+
+// ─── Nav Active Section Highlight ───
+function updateActiveNav() {
+  const sections = document.querySelectorAll('section[id]');
+  const scrollPos = window.scrollY + 120;
+  sections.forEach(sec => {
+    const top = sec.offsetTop;
+    const height = sec.offsetHeight;
+    const id = sec.getAttribute('id');
+    const link = document.querySelector(`.nav-link[data-section="${id}"]`);
+    if (link) {
+      if (scrollPos >= top && scrollPos < top + height) link.classList.add('active');
+      else link.classList.remove('active');
+    }
+  });
+}
+
+// ─── Scroll Effects ───
+function initReveal() {
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        // Trigger counters when stats section appears
+        if (e.target.closest('.stats-strip')) animateCounters();
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-scale').forEach(el => obs.observe(el));
+}
+
+// ─── Back to Top + Nav shrink ───
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('mainNav');
+  const backTop = document.getElementById('backTop');
+  if (nav) nav.classList.toggle('scrolled', window.scrollY > 40);
+  if (backTop) backTop.classList.toggle('visible', window.scrollY > 600);
+  updateActiveNav();
+});
+
+// ─── Menu ───
+function loadMenu() {
+  try {
+    const s = localStorage.getItem(STORAGE_KEY);
+    if (s) menu = JSON.parse(s);
+    else { menu = [...DEFAULT_MENU]; saveMenu(); }
+  } catch { menu = [...DEFAULT_MENU]; }
+  renderMenu(); renderAdminDishes();
+}
+function saveMenu() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(menu)); } catch {} }
+function showPage(p) {
+  document.getElementById('homePage').style.display = p === 'home' ? 'block' : 'none';
+  document.getElementById('adminPage').style.display = p === 'admin' ? 'block' : 'none';
+  if (p === 'home') window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (p === 'admin') { window.scrollTo({ top: 0 }); renderAdminDishes(); }
+  closeMobile();
+}
+function toggleMobile() { document.getElementById('mobileMenu').classList.toggle('open'); }
+function closeMobile() { document.getElementById('mobileMenu').classList.remove('open'); }
+function renderMenu() {
+  const g = document.getElementById('menuGrid');
+  if (!menu.length) {
+    g.innerHTML = '<div class="menu-empty"><div style="font-size:56px;margin-bottom:16px">🍽️</div><p style="font-size:18px;font-weight:700;color:var(--maroon)">This week\'s menu is being prepared.</p><p style="font-size:14px;margin-top:8px;color:var(--text-secondary)">Check back on Friday!</p></div>';
+    return;
+  }
+  g.innerHTML = menu.map((d, i) => `
+    <div class="menu-card tilt-card reveal stagger-${Math.min(i+1,6)}">
+      <div class="menu-card-img">
+        ${d.imageUrl ? `<img src="${d.imageUrl}" alt="${d.name}" onerror="this.parentElement.innerHTML='<div class=\\'emoji-fallback\\'>${d.emoji||'🍛'}</div>'">` : `<div class="emoji-fallback">${d.emoji||'🍛'}</div>`}
+        ${d.tag ? `<span class="menu-tag ${d.tag.toLowerCase()}">${d.tag}</span>` : ''}
+      </div>
+      <div class="menu-card-body">
+        <h3>${d.name}</h3>
+        <p>${d.desc}</p>
+        <div class="menu-nutrition">
+          ${d.cal ? `<span class="menu-nutrition-badge"><span class="material-symbols-outlined">local_fire_department</span>${d.cal}</span>` : ''}
+          ${d.protein ? `<span class="menu-nutrition-badge"><span class="material-symbols-outlined">fitness_center</span>${d.protein}</span>` : ''}
+          <span class="menu-nutrition-badge"><span class="material-symbols-outlined">eco</span>${d.tag === 'Vegan' ? 'Vegan' : 'Vegetarian'}</span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+  setTimeout(initReveal, 100);
+}
+
+// ─── Admin ───
+function tryAdminLogin() {
+  if (document.getElementById('adminKeyInput').value === ADMIN_KEY) {
+    isAdminAuth = true;
+    document.getElementById('adminLogin').style.display = 'none';
+    document.getElementById('adminPanel').style.display = 'block';
+    renderAdminDishes(); showToast('Welcome, Admin!');
+  } else showToast('Incorrect key.');
+}
+function logoutAdmin() {
+  isAdminAuth = false;
+  document.getElementById('adminLogin').style.display = 'flex';
+  document.getElementById('adminPanel').style.display = 'none';
+  document.getElementById('adminKeyInput').value = '';
+}
+function renderAdminDishes() {
+  document.getElementById('adminCount').textContent = menu.length + ' dishes on this week\'s menu';
+  document.getElementById('dishListTitle').textContent = 'Current Menu (' + menu.length + ')';
+  const l = document.getElementById('adminDishList');
+  if (!menu.length) { l.innerHTML = '<div style="text-align:center;padding:40px;color:var(--text-secondary);background:var(--cream);border-radius:var(--r)">No dishes yet.</div>'; return; }
+  const tc = {Vegan:'background:#DCFCE7;color:#16A34A',Bestseller:'background:#FEE2E2;color:#DC2626',New:'background:#FEF9C3;color:#CA8A04',Spicy:'background:#FEE2E2;color:#DC2626'};
+  l.innerHTML = menu.map(d => `<div class="admin-dish"><div class="admin-dish-emoji">${d.emoji||'🍛'}</div><div class="admin-dish-info"><h4>${d.name}</h4><p>${d.desc}</p>${d.tag ? `<span class="admin-dish-tag" style="${tc[d.tag]||'background:#F3F4F6;color:#6B7280'}">${d.tag}</span>` : ''}</div><button class="btn-delete" onclick="removeDish('${d.id}')">Remove</button></div>`).join('');
+}
+function addDish() {
+  const n = document.getElementById('dishName').value.trim();
+  if (!n) return showToast('Please enter a dish name');
+  menu.push({ id: Date.now().toString(), name: n, desc: document.getElementById('dishDesc').value.trim(), tag: document.getElementById('dishTag').value, emoji: selectedEmoji, imageUrl: document.getElementById('dishImage').value.trim(), cal: '', protein: '' });
+  saveMenu(); renderMenu(); renderAdminDishes();
+  document.getElementById('dishName').value = '';
+  document.getElementById('dishDesc').value = '';
+  document.getElementById('dishImage').value = '';
+  showToast('Dish added!');
+}
+function removeDish(id) { menu = menu.filter(d => d.id !== id); saveMenu(); renderMenu(); renderAdminDishes(); showToast('Dish removed'); }
+function initEmojiPicker() {
+  document.getElementById('emojiPicker').innerHTML = EMOJIS.map(e => `<button class="emoji-opt ${e===selectedEmoji?'active':''}" onclick="selectEmoji('${e}',this)">${e}</button>`).join('');
+}
+function selectEmoji(e, b) { selectedEmoji = e; document.querySelectorAll('.emoji-opt').forEach(x => x.classList.remove('active')); b.classList.add('active'); }
+function toggleFaq(el) { const w = el.classList.contains('open'); document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open')); if (!w) el.classList.add('open'); }
+function subscribeNewsletter() { const e = document.getElementById('newsletterEmail').value.trim(); if (!e || !e.includes('@')) return showToast('Please enter a valid email'); showToast('🎉 Subscribed! Friday menu drops incoming.'); document.getElementById('newsletterEmail').value = ''; }
+function subscribeNewsletter() { const e = document.getElementById('newsletterEmail').value.trim(); if (!e || !e.includes('@')) return showToast('Please enter a valid email'); showToast('🎉 Subscribed! Friday menu drops incoming.'); document.getElementById('newsletterEmail').value = ''; }
+function showToast(m) { const t = document.getElementById('toast'); t.textContent = m; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 2800); }
+function initReveal() {
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        if (e.target.closest('.stats-strip')) animateCounters();
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-scale').forEach(el => obs.observe(el));
+}
+
+// ─── Init ───
+window.addEventListener('DOMContentLoaded', () => {
+  loadMenu();
+  initEmojiPicker();
+  initReveal();
+  updateDeliveryBar();
+  checkCookies();
+  resetSlideTimer();
+});
+</script>
+</body>
+</html>
